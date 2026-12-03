@@ -80,9 +80,26 @@
    "icon": "🎬",
    "visible": true,
    "nav": true
+  },
+  {
+   "icon": "📁",
+   "type": "video",
+   "visible": true,
+   "nav": false,
+   "title": "الزيارة",
+   "id": "s1796319305194"
   }
  ],
  "items": [
+  {
+   "section": "s1796319305194",
+   "title": "تغطية ميدانية شاملة  زيارة الأربعين للإمام الحسين ع لحظة بلحظة",
+   "desc": "",
+   "video": "https:\/\/youtu.be\/uySx2UDPh_A?si=8QOMxXxtnFSYn235",
+   "image": "https:\/\/github.com\/ryoacademy9909-cyber\/cplus-tv-videos\/releases\/download\/media\/m1796319359474.jpg",
+   "id": 1796319363407,
+   "date": 1796319363407
+  },
   {
    "section": "festivals",
    "title": "نسترجع الذكريات    ونكتشف حكايات النجاح التي بدأت منذ الصغر",
