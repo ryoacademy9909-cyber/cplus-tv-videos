@@ -1,0 +1,90 @@
+{
+ "settings": {
+  "name": "قناة سي بلس الفضائية",
+  "slogan": "صوت إخباري عراقي يبث الحقيقة كما هي",
+  "about": "قناة سي بلس الفضائية هي قناة إخبارية فضائية عراقية تنطلق من قلب بغداد، تنقل الحدث كما هو بلا تزييف ولا مبالغة، وتقدم تغطية شاملة ومستمرة لأهم الأخبار المحلية والعربية والدولية عبر بث مباشر على مدار الساعة.",
+  "vision": "أن نكون القناة العراقية الرائدة إعلاميًا في نقل الحقيقة وتحليل الحدث.",
+  "mission": "إيصال الخبر الموثوق إلى المشاهد أينما كان، بأسرع وأدق وسيلة.",
+  "phone": "07770211173",
+  "whatsapp": "9647770211173",
+  "email": "",
+  "address": "بغداد - العراق",
+  "ticker": "مرحباً بكم في تطبيق قناة سي بلس الفضائية • تابعوا البث المباشر على مدار الساعة"
+ },
+ "socials": [
+  {
+   "name": "يوتيوب",
+   "url": "https:\/\/www.youtube.com\/@cplus_tv",
+   "color": "#FF0000"
+  },
+  {
+   "name": "إنستغرام",
+   "url": "https:\/\/www.instagram.com\/cplus_tv\/",
+   "color": "#E1306C"
+  },
+  {
+   "name": "فيسبوك",
+   "url": "https:\/\/www.facebook.com\/cplustv1",
+   "color": "#1877F2"
+  },
+  {
+   "name": "تيك توك",
+   "url": "https:\/\/www.tiktok.com\/@cplus_tv",
+   "color": "#25F4EE"
+  }
+ ],
+ "live": {
+  "mode": "url",
+  "title": "قصة_مقاتل وراء كل بطل مدرب يصنع المستحيل |المدرب محمد غفوري و البطل محمد الثقفي",
+  "url": "https:\/\/youtu.be\/oVoFWBzJRxY?si=lW31oKZvwWqyvsuv",
+  "playlist": [
+   {
+    "title": "قصة_مقاتل وراء كل بطل مدرب يصنع المستحيل |المدرب محمد غفوري و البطل محمد الثقفي",
+    "url": "https:\/\/youtu.be\/oVoFWBzJRxY?si=lW31oKZvwWqyvsuv"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "programs",
+   "title": "البرامج",
+   "type": "video",
+   "icon": "📺",
+   "visible": true,
+   "nav": true
+  },
+  {
+   "id": "festivals",
+   "title": "المهرجانات",
+   "type": "video",
+   "icon": "🎉",
+   "visible": true,
+   "nav": true
+  },
+  {
+   "id": "news",
+   "title": "الأخبار",
+   "type": "video",
+   "icon": "📰",
+   "visible": true,
+   "nav": true
+  },
+  {
+   "id": "photonews",
+   "title": "أخبار مصوّرة",
+   "type": "photo",
+   "icon": "🖼",
+   "visible": true,
+   "nav": false
+  },
+  {
+   "id": "reels",
+   "title": "الريلز",
+   "type": "reels",
+   "icon": "🎬",
+   "visible": true,
+   "nav": true
+  }
+ ],
+ "items": []
+}
