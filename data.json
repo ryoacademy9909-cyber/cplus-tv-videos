@@ -14,29 +14,29 @@
  "socials": [
   {
    "name": "يوتيوب",
-   "url": "https:\/\/www.youtube.com\/@cplus_tv",
+   "url": "https://www.youtube.com/@cplus_tv",
    "color": "#FF0000"
   },
   {
    "name": "إنستغرام",
-   "url": "https:\/\/www.instagram.com\/cplus_tv\/",
+   "url": "https://www.instagram.com/cplus_tv/",
    "color": "#E1306C"
   },
   {
    "name": "فيسبوك",
-   "url": "https:\/\/www.facebook.com\/cplustv1",
+   "url": "https://www.facebook.com/cplustv1",
    "color": "#1877F2"
   },
   {
    "name": "تيك توك",
-   "url": "https:\/\/www.tiktok.com\/@cplus_tv",
+   "url": "https://www.tiktok.com/@cplus_tv",
    "color": "#25F4EE"
   }
  ],
  "live": {
   "mode": "url",
-  "title": "",
-  "url": "https:\/\/test-streams.mux.dev\/x36xhzz\/x36xhzz.m3u8](https:\/\/test-streams.mux.dev\/x36xhzz\/x36xhzz.m3u8",
+  "title": "البث المباشر",
+  "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
   "playlist": [],
   "schedule": []
  },
@@ -103,24 +103,24 @@
    "section": "reels",
    "title": "نداء السيد القائد هادف الى ماذا؟",
    "desc": "",
-   "video": "https:\/\/www.instagram.com\/reel\/DghGXldNifT\/?fqnt=MW5zdXFmeWkyY25oYg==",
-   "image": "https:\/\/github.com\/ryoacademy9909-cyber\/cplus-tv-videos\/releases\/download\/media\/m1796367224673.jpg",
+   "video": "https://www.instagram.com/reel/DghGXldNifT/?fqnt=MW5zdXFmeWkyY25oYg==",
+   "image": "https://github.com/ryoacademy9909-cyber/cplus-tv-videos/releases/download/media/m1796367224673.jpg",
    "id": 1796367250773,
    "date": 1796367250773,
    "children": [
     {
      "title": "صلاة الجمعة الاصلاح",
      "desc": "",
-     "video": "https:\/\/www.instagram.com\/reel\/DghIwVstxQk\/?jplx=MTNiM29rZ2FxczYwcw==",
-     "image": "https:\/\/github.com\/ryoacademy9909-cyber\/cplus-tv-videos\/releases\/download\/media\/m1796410981702.jpg",
+     "video": "https://www.instagram.com/reel/DghIwVstxQk/?jplx=MTNiM29rZ2FxczYwcw==",
+     "image": "https://github.com/ryoacademy9909-cyber/cplus-tv-videos/releases/download/media/m1796410981702.jpg",
      "id": 1796410693312,
      "date": 1796410693312
     },
     {
      "title": "ما يريد الشعب ؟",
      "desc": "",
-     "video": "https:\/\/www.instagram.com\/reel\/DghL0fBNjgE\/?avpt=MW1tN2FpbDl4bGtodQ==",
-     "image": "https:\/\/github.com\/ryoacademy9909-cyber\/cplus-tv-videos\/releases\/download\/media\/m1796410932380.jpg",
+     "video": "https://www.instagram.com/reel/DghL0fBNjgE/?avpt=MW1tN2FpbDl4bGtodQ==",
+     "image": "https://github.com/ryoacademy9909-cyber/cplus-tv-videos/releases/download/media/m1796410932380.jpg",
      "id": 1796410940703,
      "date": 1796410940703
     }
@@ -130,8 +130,8 @@
    "section": "s1796319305194",
    "title": "تغطية ميدانية شاملة  زيارة الأربعين للإمام الحسين ع لحظة بلحظة",
    "desc": "",
-   "video": "https:\/\/youtu.be\/uySx2UDPh_A?si=8QOMxXxtnFSYn235",
-   "image": "https:\/\/github.com\/ryoacademy9909-cyber\/cplus-tv-videos\/releases\/download\/media\/m1796319359474.jpg",
+   "video": "https://youtu.be/uySx2UDPh_A?si=8QOMxXxtnFSYn235",
+   "image": "https://github.com/ryoacademy9909-cyber/cplus-tv-videos/releases/download/media/m1796319359474.jpg",
    "id": 1796319363407,
    "date": 1796319363407
   },
@@ -139,8 +139,8 @@
    "section": "festivals",
    "title": "نسترجع الذكريات    ونكتشف حكايات النجاح التي بدأت منذ الصغر",
    "desc": "",
-   "video": "https:\/\/youtu.be\/dL0aFKtoyHI?si=oEaiVCKZw0ZLnf-K",
-   "image": "https:\/\/github.com\/ryoacademy9909-cyber\/cplus-tv-videos\/releases\/download\/media\/m1796319215881.jpg",
+   "video": "https://youtu.be/dL0aFKtoyHI?si=oEaiVCKZw0ZLnf-K",
+   "image": "https://github.com/ryoacademy9909-cyber/cplus-tv-videos/releases/download/media/m1796319215881.jpg",
    "id": 1796319237574,
    "date": 1796319237574
   },
@@ -148,8 +148,8 @@
    "section": "programs",
    "title": "صعود الدولار في العراق  إلى أين يصل سعر الصرف؟ ظلال مع حسين الكعبي",
    "desc": "",
-   "video": "https:\/\/youtu.be\/Yv5iuncN-yw?si=ScAKh9OZFY03PoC4",
-   "image": "https:\/\/github.com\/ryoacademy9909-cyber\/cplus-tv-videos\/releases\/download\/media\/m1796319168316.jpg",
+   "video": "https://youtu.be/Yv5iuncN-yw?si=ScAKh9OZFY03PoC4",
+   "image": "https://github.com/ryoacademy9909-cyber/cplus-tv-videos/releases/download/media/m1796319168316.jpg",
    "id": 1796319174503,
    "date": 1796319174503
   },
@@ -157,24 +157,24 @@
    "section": "programs",
    "title": "الــشـورجـــة تـفـقــد بـــــــريـقــهـــــا التــــــجـــــاري برنامج على السجة",
    "desc": "",
-   "video": "https:\/\/youtu.be\/21CBkPkwB3k?si=1KRHI_u_2w9Hrhfn",
-   "image": "https:\/\/github.com\/ryoacademy9909-cyber\/cplus-tv-videos\/releases\/download\/media\/m1796319021232.jpg",
+   "video": "https://youtu.be/21CBkPkwB3k?si=1KRHI_u_2w9Hrhfn",
+   "image": "https://github.com/ryoacademy9909-cyber/cplus-tv-videos/releases/download/media/m1796319021232.jpg",
    "id": 1796319063458,
    "date": 1796319063458,
    "children": [
     {
      "title": "برنامج على السجة  صعود الدولار في العراق.. شنو الأسباب؟ | على السجّة مع علي فاضل | C Plus",
      "desc": "",
-     "video": "https:\/\/youtube.com\/playlist?list=PLcqn2R8brUlk&si=z3G10uzz61J1Td4l",
-     "image": "https:\/\/github.com\/ryoacademy9909-cyber\/cplus-tv-videos\/releases\/download\/media\/m1796411147509.jpg",
+     "video": "https://youtube.com/playlist?list=PLcqn2R8brUlk&si=z3G10uzz61J1Td4l",
+     "image": "https://github.com/ryoacademy9909-cyber/cplus-tv-videos/releases/download/media/m1796411147509.jpg",
      "id": 1796411133238,
      "date": 1796411133238
     },
     {
      "title": "الــشـورجـــة تـفـقــد بـــــــريـقــهـــــا التــــــجـــــاري برنامج على السجة",
      "desc": "",
-     "video": "https:\/\/youtu.be\/21CBkPkwB3k?si=1KRHI_u_2w9Hrhfn",
-     "image": "https:\/\/github.com\/ryoacademy9909-cyber\/cplus-tv-videos\/releases\/download\/media\/m1796411220809.jpg",
+     "video": "https://youtu.be/21CBkPkwB3k?si=1KRHI_u_2w9Hrhfn",
+     "image": "https://github.com/ryoacademy9909-cyber/cplus-tv-videos/releases/download/media/m1796411220809.jpg",
      "id": 1796411228361,
      "date": 1796411228361
     }
@@ -184,8 +184,8 @@
    "section": "festivals",
    "title": "#من_قلب_الحدث | تغطية خاصة لمهرجان فريق أساطير الجمال | دورة حورية بغداد",
    "desc": "",
-   "video": "https:\/\/youtu.be\/MSH4rjBeELs?si=AbE4D1LRldVarHeK",
-   "image": "https:\/\/github.com\/ryoacademy9909-cyber\/cplus-tv-videos\/releases\/download\/media\/m1796318871140.jpg",
+   "video": "https://youtu.be/MSH4rjBeELs?si=AbE4D1LRldVarHeK",
+   "image": "https://github.com/ryoacademy9909-cyber/cplus-tv-videos/releases/download/media/m1796318871140.jpg",
    "id": 1796318876408,
    "date": 1796318876408
   },
@@ -193,8 +193,8 @@
    "section": "programs",
    "title": "الحلقة الاولى  قصة_مقاتل وراء كل بطل مدرب يصنع المستحيل |المدرب محمد غفوري و البطل محمد الثقفي",
    "desc": "من رحم المعاناة تولد الأبطال… 🥋🔥\n\nفي هذه الحلقة من برنامج **«قصة مقاتل»** نلتقي بـ **محمد الثقفي، بطل العالم في رياضة كيوكوشنكاي كاراتيه**، في حوار مختلف نتعرف من خلاله على الجانب الآخر من حياة البطل؛ بعيدًا عن لحظة التتويج والأضواء.\n\nكيف بدأت رحلته في عالم الكاراتيه؟\nما الصعوبات والمعاناة التي واجهها في طريقه؟\nوكيف تحولت التحديات إلى دافع لصناعة بطل يقف على منصات التتويج العالمية؟\n\nحديث عن **الانضباط، التضحية، الألم، الإصرار، الفشل، النجاح، والرحلة الطويلة التي تقف خلف كل إنجاز**.\n\n🎙️ **برنامج: قصة مقاتل**\n🥋 **الضيف: محمد الثقفي – بطل العالم في الكيوكوشنكاي كاراتيه** والمدرب محمد غفوري\n⏱️ **مدة الحلقة: 51 دقيقة**\n\nإذا كنت من محبي الرياضات القتالية أو تبحث عن قصة حقيقية تحمل الإصرار والتحدي، فهذه الحلقة تستحق المشاهدة حتى النهاية.\n\n**من رحم المعاناة… تولد الأبطال.**\n\nلا تنسَ الاشتراك في القناة وتفعيل 🔔 لمتابعة الحلقات القادمة من **قصة مقاتل**.\n\n#قصة_مقاتل #محمد_الثقفي #كيوكوشنكاي #كاراتيه #بطل_العالم #الرياضات_القتالية #كيوكوشن #Karate #Kyokushin #MartialArts\n\n\nمحمد الثقفي, محمد الثقفي بطل العالم, محمد الثقفي كيوكوشنكاي, بطل العالم كيوكوشنكاي, بطل العالم في الكاراتيه, كيوكوشنكاي كاراتيه, كاراتيه, كيوكوشن, رياضة الكاراتيه, الرياضات القتالية, قصة مقاتل, برنامج قصة مقاتل, مقابلة محمد الثقفي, لقاء محمد الثقفي, أبطال الكاراتيه, أبطال العراق, بطل عراقي, كاراتيه العراق, كيوكوشنكاي العراق, Kyokushinkai, Kyokushin Karate, Kyokushin, Karate Champion, Martial Arts, World Champion, Iraqi Karate, قصة بطل, قصص الأبطال, من رحم المعاناة تولد الأبطال, التحفيز, الإصرار, الانضباط, النجاح, صناعة الأبطال",
-   "video": "https:\/\/youtube.com\/playlist?list=PLcVLTddGD2RU&si=3Q6kjZvjIx62_1Ci",
-   "image": "https:\/\/github.com\/ryoacademy9909-cyber\/cplus-tv-videos\/releases\/download\/media\/m1796318636670.jpg",
+   "video": "https://youtube.com/playlist?list=PLcVLTddGD2RU&si=3Q6kjZvjIx62_1Ci",
+   "image": "https://github.com/ryoacademy9909-cyber/cplus-tv-videos/releases/download/media/m1796318636670.jpg",
    "id": 1796318667148,
    "date": 1796318667148
   },
@@ -202,8 +202,8 @@
    "section": "reels",
    "title": "لماذا ترتفع حالات الطلاق؟ 💔",
    "desc": "تقديم : محمد عمار \n\nهل السبب هو ضعف التواصل أم الضغوط الاقتصادية أم التوقعات غير الواقعية من الزواج\n\nفي هذا الريلز نستعرض أبرز الأسباب التي تؤدي إلى ارتفاع معدلات الطلاق ونناقش كيف يمكن للوعي والحوار أن يسهما في بناء علاقة زوجية أكثر استقرارًا\n\nشاركنا رأيك في التعليقات ما السبب الأكثر تأثيرًا من وجهة نظرك\n\n#الطلاق #العلاقات_الزوجية #الزواج #الأسرة #التواصل التوعية الصحة_النفسية العلاقات",
-   "video": "https:\/\/www.instagram.com\/reel\/DgdbKRvoMn1\/?knvt=MWpia3lpY2UwOXRlOQ==",
-   "image": "https:\/\/github.com\/ryoacademy9909-cyber\/cplus-tv-videos\/releases\/download\/media\/m1796265894232.jpg",
+   "video": "https://www.instagram.com/reel/DgdbKRvoMn1/?knvt=MWpia3lpY2UwOXRlOQ==",
+   "image": "https://github.com/ryoacademy9909-cyber/cplus-tv-videos/releases/download/media/m1796265894232.jpg",
    "id": 1796262316143,
    "date": 1796262316143
   },
@@ -211,8 +211,8 @@
    "section": "reels",
    "title": "انتظرونا في برنامج همهمات قريباً على قناة سي بلس الفضائية",
    "desc": "",
-   "video": "https:\/\/www.instagram.com\/reel\/DeRufgAIDFt\/?bqrl=MWZ0NnZoaXFkbXFteA==",
-   "image": "https:\/\/github.com\/ryoacademy9909-cyber\/cplus-tv-videos\/releases\/download\/media\/m1796318202846.jpg",
+   "video": "https://www.instagram.com/reel/DeRufgAIDFt/?bqrl=MWZ0NnZoaXFkbXFteA==",
+   "image": "https://github.com/ryoacademy9909-cyber/cplus-tv-videos/releases/download/media/m1796318202846.jpg",
    "id": 1796318205563,
    "date": 1796318205563
   },
@@ -220,8 +220,8 @@
    "section": "reels",
    "title": "إلى أين تتجه؟ رسالة مهمة من بطل اسيا لكل لاعب",
    "desc": "",
-   "video": "https:\/\/www.instagram.com\/reel\/DcRkfr9i_8j\/?bqrl=cWRkdHg4ZHh3Y2o1",
-   "image": "https:\/\/github.com\/ryoacademy9909-cyber\/cplus-tv-videos\/releases\/download\/media\/m1796318427440.jpg",
+   "video": "https://www.instagram.com/reel/DcRkfr9i_8j/?bqrl=cWRkdHg4ZHh3Y2o1",
+   "image": "https://github.com/ryoacademy9909-cyber/cplus-tv-videos/releases/download/media/m1796318427440.jpg",
    "id": 1796318430557,
    "date": 1796318430557
   },
@@ -229,8 +229,8 @@
    "section": "reels",
    "title": "الدولار$",
    "desc": "",
-   "video": "https:\/\/www.instagram.com\/reel\/DeTr__0OkEb\/?hvrq=NWg1Z21pN2gwN29v",
-   "image": "https:\/\/github.com\/ryoacademy9909-cyber\/cplus-tv-videos\/releases\/download\/media\/m1796318153998.jpg",
+   "video": "https://www.instagram.com/reel/DeTr__0OkEb/?hvrq=NWg1Z21pN2gwN29v",
+   "image": "https://github.com/ryoacademy9909-cyber/cplus-tv-videos/releases/download/media/m1796318153998.jpg",
    "id": 1796318158442,
    "date": 1796318158442
   },
@@ -238,8 +238,8 @@
    "section": "reels",
    "title": "قرار النقابة في المهرجان قرار صحيح ام لا",
    "desc": "قرار النقابة في المهرجان أثار جدلًا واسعًا بين الفنانين والمتابعين، فهل كان القرار صحيحًا وفي محله؟ أم كان من الأفضل اتخاذ قرار آخر؟ 🤔\nنترك لكم الحكم بعد معرفة التفاصيل والاستماع إلى مختلف وجهات النظر.",
-   "video": "https:\/\/www.instagram.com\/reel\/DcROfV_ibxV\/?gwpx=dWlvaGpwMHZ2NWE4",
-   "image": "https:\/\/github.com\/ryoacademy9909-cyber\/cplus-tv-videos\/releases\/download\/media\/m1796318494576.jpg",
+   "video": "https://www.instagram.com/reel/DcROfV_ibxV/?gwpx=dWlvaGpwMHZ2NWE4",
+   "image": "https://github.com/ryoacademy9909-cyber/cplus-tv-videos/releases/download/media/m1796318494576.jpg",
    "id": 1796318498589,
    "date": 1796318498589
   },
@@ -247,8 +247,8 @@
    "section": "reels",
    "title": "حجي متقاعد يتكلم عن حالتة",
    "desc": "",
-   "video": "https:\/\/www.instagram.com\/reel\/De5th2NoSKe\/?cnvx=MWRxdno5cGJpZjJwcw==",
-   "image": "https:\/\/github.com\/ryoacademy9909-cyber\/cplus-tv-videos\/releases\/download\/media\/m1796318039730.jpg",
+   "video": "https://www.instagram.com/reel/De5th2NoSKe/?cnvx=MWRxdno5cGJpZjJwcw==",
+   "image": "https://github.com/ryoacademy9909-cyber/cplus-tv-videos/releases/download/media/m1796318039730.jpg",
    "id": 1796318074628,
    "date": 1796318074628
   },
@@ -256,8 +256,8 @@
    "section": "reels",
    "title": "برنامج على السجة أي حزية تعبير ماكو للمواطن",
    "desc": "",
-   "video": "https:\/\/www.instagram.com\/reel\/De6_kwJO98v\/?cnvx=MXVrMGI0NjRnMWp2YQ==",
-   "image": "https:\/\/github.com\/ryoacademy9909-cyber\/cplus-tv-videos\/releases\/download\/media\/m1796317971182.jpg",
+   "video": "https://www.instagram.com/reel/De6_kwJO98v/?cnvx=MXVrMGI0NjRnMWp2YQ==",
+   "image": "https://github.com/ryoacademy9909-cyber/cplus-tv-videos/releases/download/media/m1796317971182.jpg",
    "id": 1796317973855,
    "date": 1796317973855
   },
@@ -265,8 +265,8 @@
    "section": "reels",
    "title": "اسمع ماذا قال الأستاذ علي المميز.. رسالة تستحق أن تسمعها",
    "desc": "",
-   "video": "https:\/\/www.instagram.com\/reel\/DcT6abjOPVE\/?gwpx=a3RyOXZ5amE4enE1",
-   "image": "https:\/\/github.com\/ryoacademy9909-cyber\/cplus-tv-videos\/releases\/download\/media\/m1796318364449.jpg",
+   "video": "https://www.instagram.com/reel/DcT6abjOPVE/?gwpx=a3RyOXZ5amE4enE1",
+   "image": "https://github.com/ryoacademy9909-cyber/cplus-tv-videos/releases/download/media/m1796318364449.jpg",
    "id": 1796318373927,
    "date": 1796318373927
   },
@@ -274,8 +274,8 @@
    "section": "reels",
    "title": "تضاهرات في ساحة التحرير",
    "desc": "",
-   "video": "https:\/\/www.instagram.com\/reel\/De75DcOoKbt\/?avpt=MTBrdmZtazRmZjNocg==",
-   "image": "https:\/\/github.com\/ryoacademy9909-cyber\/cplus-tv-videos\/releases\/download\/media\/m1796317900459.jpg",
+   "video": "https://www.instagram.com/reel/De75DcOoKbt/?avpt=MTBrdmZtazRmZjNocg==",
+   "image": "https://github.com/ryoacademy9909-cyber/cplus-tv-videos/releases/download/media/m1796317900459.jpg",
    "id": 1796317908258,
    "date": 1796317908258
   },
@@ -283,8 +283,8 @@
    "section": "reels",
    "title": "تضاهرات في ساحة التحرير",
    "desc": "",
-   "video": "https:\/\/www.instagram.com\/reel\/De78WlIoZeA\/?fqnt=YWozcG9ncGxudDk4",
-   "image": "https:\/\/github.com\/ryoacademy9909-cyber\/cplus-tv-videos\/releases\/download\/media\/m1796317843653.jpg",
+   "video": "https://www.instagram.com/reel/De78WlIoZeA/?fqnt=YWozcG9ncGxudDk4",
+   "image": "https://github.com/ryoacademy9909-cyber/cplus-tv-videos/releases/download/media/m1796317843653.jpg",
    "id": 1796317852464,
    "date": 1796317852464
   },
@@ -292,8 +292,8 @@
    "section": "reels",
    "title": "تضاهرات في ساحة التحرير",
    "desc": "",
-   "video": "https:\/\/www.instagram.com\/reel\/De8K1-OoDqD\/?dmpr=MXRweG4wMXBlMnc3Yg==",
-   "image": "https:\/\/github.com\/ryoacademy9909-cyber\/cplus-tv-videos\/releases\/download\/media\/m1796317653745.jpg",
+   "video": "https://www.instagram.com/reel/De8K1-OoDqD/?dmpr=MXRweG4wMXBlMnc3Yg==",
+   "image": "https://github.com/ryoacademy9909-cyber/cplus-tv-videos/releases/download/media/m1796317653745.jpg",
    "id": 1796317657901,
    "date": 1796317657901
   },
@@ -301,8 +301,8 @@
    "section": "reels",
    "title": "تضاهرات في ساحة التحرير",
    "desc": "",
-   "video": "https:\/\/www.instagram.com\/reel\/De7_hBpItrm\/?gwpx=dWxraWY5YnF3MG1n",
-   "image": "https:\/\/github.com\/ryoacademy9909-cyber\/cplus-tv-videos\/releases\/download\/media\/m1796317729647.jpg",
+   "video": "https://www.instagram.com/reel/De7_hBpItrm/?gwpx=dWxraWY5YnF3MG1n",
+   "image": "https://github.com/ryoacademy9909-cyber/cplus-tv-videos/releases/download/media/m1796317729647.jpg",
    "id": 1796317732747,
    "date": 1796317732747
   },
@@ -310,8 +310,8 @@
    "section": "reels",
    "title": "ابني بقناص براس",
    "desc": "",
-   "video": "https:\/\/www.instagram.com\/reel\/De-Uz_Yulij\/?avpt=YzFxdThuOGw1MDhv",
-   "image": "https:\/\/github.com\/ryoacademy9909-cyber\/cplus-tv-videos\/releases\/download\/media\/m1796317559978.jpg",
+   "video": "https://www.instagram.com/reel/De-Uz_Yulij/?avpt=YzFxdThuOGw1MDhv",
+   "image": "https://github.com/ryoacademy9909-cyber/cplus-tv-videos/releases/download/media/m1796317559978.jpg",
    "id": 1796317571921,
    "date": 1796317571921
   },
@@ -319,8 +319,8 @@
    "section": "reels",
    "title": "شنو ذنب ابني نكتل بالتحرير",
    "desc": "",
-   "video": "https:\/\/www.instagram.com\/reel\/De_1IScOJwf\/?hvrq=MTIxZGRpcmY3cXB4Ng==",
-   "image": "https:\/\/github.com\/ryoacademy9909-cyber\/cplus-tv-videos\/releases\/download\/media\/m1796317492032.jpg",
+   "video": "https://www.instagram.com/reel/De_1IScOJwf/?hvrq=MTIxZGRpcmY3cXB4Ng==",
+   "image": "https://github.com/ryoacademy9909-cyber/cplus-tv-videos/releases/download/media/m1796317492032.jpg",
    "id": 1796317498301,
    "date": 1796317498301
   },
@@ -328,8 +328,8 @@
    "section": "reels",
    "title": "بلد منهار بلد مليتن فساد",
    "desc": "",
-   "video": "https:\/\/www.instagram.com\/reel\/DfAf2Pgusp3\/?jplx=MTZpd2x0ZWlwcGNzbA==",
-   "image": "https:\/\/github.com\/ryoacademy9909-cyber\/cplus-tv-videos\/releases\/download\/media\/m1796317375107.jpg",
+   "video": "https://www.instagram.com/reel/DfAf2Pgusp3/?jplx=MTZpd2x0ZWlwcGNzbA==",
+   "image": "https://github.com/ryoacademy9909-cyber/cplus-tv-videos/releases/download/media/m1796317375107.jpg",
    "id": 1796317402494,
    "date": 1796317402494
   },
@@ -337,8 +337,8 @@
    "section": "reels",
    "title": "ابني باسجن عمرة 13 سنة",
    "desc": "",
-   "video": "https:\/\/www.instagram.com\/reel\/DfB8kptO1Ht\/?avpt=MWxnYmRiZmM2dHM4NQ==",
-   "image": "https:\/\/github.com\/ryoacademy9909-cyber\/cplus-tv-videos\/releases\/download\/media\/m1796317319140.jpg",
+   "video": "https://www.instagram.com/reel/DfB8kptO1Ht/?avpt=MWxnYmRiZmM2dHM4NQ==",
+   "image": "https://github.com/ryoacademy9909-cyber/cplus-tv-videos/releases/download/media/m1796317319140.jpg",
    "id": 1796317260158,
    "date": 1796317260158
   }
