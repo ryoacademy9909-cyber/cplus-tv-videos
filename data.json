@@ -34,15 +34,10 @@
   }
  ],
  "live": {
-  "mode": "playlist",
-  "title": "",
-  "url": "",
-  "playlist": [
-   {
-    "title": "قصة_مقاتل وراء كل بطل مدرب يصنع المستحيل |المدرب محمد غفوري و البطل محمد الثقفي",
-    "url": "https:\/\/youtu.be\/oVoFWBzJRxY?si=2pV0YHgmDyD1wzcC"
-   }
-  ],
+  "mode": "url",
+  "title": "كربلاء",
+  "url": "https:\/\/ktvlive.online\/stream\/hls\/ch2.m3u8",
+  "playlist": [],
   "schedule": []
  },
  "sections": [
