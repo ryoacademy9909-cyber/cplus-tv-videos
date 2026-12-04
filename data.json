@@ -35,8 +35,8 @@
  ],
  "live": {
   "mode": "url",
-  "title": "قصة_مقاتل وراء كل بطل مدرب يصنع المستحيل |المدرب محمد غفوري و البطل محمد الثقفي",
-  "url": "https:\/\/youtu.be\/oVoFWBzJRxY?si=lW31oKZvwWqyvsuv",
+  "title": "",
+  "url": "",
   "playlist": [],
   "schedule": []
  },
@@ -88,6 +88,14 @@
    "nav": false,
    "title": "الزيارة",
    "id": "s1796319305194"
+  },
+  {
+   "id": "ziyara",
+   "title": "الزيارة",
+   "type": "video",
+   "icon": "🕌",
+   "visible": true,
+   "nav": false
   }
  ],
  "items": [
