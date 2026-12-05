@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>قناة سي بلس الفضائية</title>
+<meta property="og:title" content="شاهد على تطبيق قناة سي بلس الفضائية">
+<style>
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#1E2257;color:#fff;font-family:Tahoma,Arial,sans-serif;text-align:center}
+.c{padding:28px}
+h1{color:#FFD015;font-size:22px}
+a.b{display:block;margin:12px auto;max-width:280px;padding:14px;border-radius:16px;background:#FFD015;color:#1E2257;font-weight:bold;text-decoration:none}
+a.s{background:#2C3180;color:#fff}
+</style>
+</head>
+<body>
+<div class="c">
+<h1>قناة سي بلس الفضائية</h1>
+<p>جارٍ فتح المحتوى في التطبيق…</p>
+<a class="b" id="open" href="#">فتح في التطبيق</a>
+<a class="b s" href="https://play.google.com/store/apps/details?id=tv.cplus.tv">تحميل التطبيق من Google Play</a>
+</div>
+<script>
+var id=new URLSearchParams(location.search).get('i')||'';
+var store='https://play.google.com/store/apps/details?id=tv.cplus.tv';
+var intent='intent://item/'+encodeURIComponent(id)+'#Intent;scheme=cplustv;package=tv.cplus.tv;S.browser_fallback_url='+encodeURIComponent(store)+';end';
+var app='cplustv://item/'+encodeURIComponent(id);
+var isAndroid=/android/i.test(navigator.userAgent);
+document.getElementById('open').href=isAndroid?intent:app;
+if(isAndroid&&id){location.href=intent;}
+</script>
+</body>
+</html>
