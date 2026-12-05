@@ -10,7 +10,8 @@
   "email": "",
   "address": "بغداد - العراق",
   "ticker": "مرحباً بكم في تطبيق قناة سي بلس الفضائية • تابعوا البث المباشر على مدار الساعة",
-  "theme": "mother"
+  "theme": "default",
+  "themeAuto": true
  },
  "socials": [
   {
